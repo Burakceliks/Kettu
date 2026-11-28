@@ -31,7 +31,8 @@
   <a href="https://github.com/KettuAI/relay">自建中继</a> ·
   <a href="./ROADMAP.zh-CN.md">路线图</a> ·
   <a href="https://www.kettu.sh/zh-CN/community/">交流群</a> ·
-  <a href="./README.md">English</a>
+  <a href="./README.md">English</a> ·
+  <a href="./README.tr.md">Türkçe</a>
 </p>
 
 </div>
