@@ -31,7 +31,8 @@
   <a href="https://github.com/KettuAI/relay">Self-Hosted Relay</a> ·
   <a href="./ROADMAP.md">Roadmap</a> ·
   <a href="https://www.kettu.sh/community/">Community</a> ·
-  <a href="./README.zh-CN.md">简体中文</a>
+  <a href="./README.zh-CN.md">简体中文</a> ·
+  <a href="./README.tr.md">Türkçe</a>
 </p>
 
 </div>
