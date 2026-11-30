@@ -30,7 +30,7 @@ const SYMBOL_COLOR = { light: '#10161e', dark: '#e8ecf1' }
 let chosen: Theme | null = null
 
 const DEFAULT_SIZE = { width: 1280, height: 820 }
-const MIN_SIZE = { width: 960, height: 600 }
+const MIN_SIZE = { width: 480, height: 520 }
 
 let zoom: ZoomLevel = DEFAULT_SETTINGS.appearance.zoom
 
